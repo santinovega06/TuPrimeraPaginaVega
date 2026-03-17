@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block contenido %}
+<h2>Resultados</h2>
+
+{% for post in posts %}
+    <p>{{ post.titulo }} - {{ post.autor }}</p>
+{% endfor %}
+
+{% endblock %}

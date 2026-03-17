@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block contenido %}
+<h2>Buscar Post</h2>
+
+<form method="GET" action="/resultados/">
+    <input type="text" name="titulo" placeholder="Buscar titulo">
+    <button type="submit">Buscar</button>
+</form>
+
+{% endblock %}
